@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+.header {
+  height: 60px;
+  background: #111;
+  color: #d4af37;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  height: 60vh;
+  background: url("./Section2.png") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+}
+
+.hero-text p {
+  margin: 15px 0;
+}
+
+.hero-text button {
+  padding: 10px 25px;
+  background: #d4af37;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.featured {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.line {
+  width: 60px;
+  height: 3px;
+  background: #d4af37;
+  margin: 10px auto 30px;
+}
+
+.food-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.food-list img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about p {
+  max-width: 600px;
+  margin: 20px auto 0;
+  font-size: 14px;
+}
+
+.footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
